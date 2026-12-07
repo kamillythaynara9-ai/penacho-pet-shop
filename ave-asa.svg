@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 260" width="250" height="260">
+  <!-- asa: presa no ombro (160,151), abre para trás e para baixo -->
+  <path d="M168 140 Q170 196 120 226 Q70 246 30 222 Q70 214 96 196 Q132 168 140 138 Q154 126 168 140 Z" fill="#2f6f0c"/>
+  <path d="M30 222 Q70 214 96 196 L104 214 Q72 234 30 222 Z" fill="#0475b9"/>
+  <path d="M96 196 Q132 168 140 138 L150 150 Q140 186 104 214 Z" fill="#3fb0ec"/>
+  <path d="M150 150 Q160 178 140 200" stroke="#7cc242" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>

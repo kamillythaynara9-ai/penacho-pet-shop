@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 260" width="250" height="260">
+  <!-- cauda -->
+  <path d="M120 200 L48 250 Q40 254 46 244 L104 186 Z" fill="#0475b9"/>
+  <path d="M128 206 L70 258 Q62 262 66 252 L112 194 Z" fill="#3fb0ec"/>
+  <!-- corpo -->
+  <ellipse cx="150" cy="170" rx="52" ry="70" fill="#5aa514"/>
+  <ellipse cx="168" cy="182" rx="30" ry="54" fill="#fdce02"/>
+  <!-- cabeça -->
+  <circle cx="168" cy="86" r="56" fill="#5aa514"/>
+  <path d="M136 40 Q150 10 172 30 Q186 8 196 38" fill="#7cc242"/>
+  <circle cx="186" cy="96" r="30" fill="#fdce02"/>
+  <!-- olho -->
+  <circle cx="184" cy="78" r="15" fill="#fff"/>
+  <circle cx="188" cy="78" r="9" fill="#0d2233"/>
+  <circle cx="191" cy="74" r="3" fill="#fff"/>
+  <!-- bico -->
+  <path d="M206 76 Q246 78 236 118 Q230 104 210 104 Z" fill="#f39a0c"/>
+  <path d="M210 104 Q226 104 228 116 Q216 120 208 112 Z" fill="#c76f00"/>
+  <!-- pés -->
+  <path d="M140 236 v14 M156 238 v14" stroke="#4a5f70" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- asa: presa no ombro (160,151), abre para trás e para baixo -->
+  <path d="M168 140 Q170 196 120 226 Q70 246 30 222 Q70 214 96 196 Q132 168 140 138 Q154 126 168 140 Z" fill="#2f6f0c"/>
+  <path d="M30 222 Q70 214 96 196 L104 214 Q72 234 30 222 Z" fill="#0475b9"/>
+  <path d="M96 196 Q132 168 140 138 L150 150 Q140 186 104 214 Z" fill="#3fb0ec"/>
+  <path d="M150 150 Q160 178 140 200" stroke="#7cc242" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>
